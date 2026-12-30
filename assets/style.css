@@ -1,0 +1,26 @@
+/* A night chart: deep water, cream ships, orange hits */
+:root {
+  color-scheme: dark;
+  --bg: #0a2c3c; --ink: #f2ead6; --panel: #124459; --quiet: #5f8ea0; --button: #f2ead6; --button-ink: #0a2c3c; --focus: #ffc46b;
+  --font: "Avenir Next", Avenir, "Segoe UI", system-ui, sans-serif; --round: 4px; --width: 900px;
+}
+#headline { font-size: 21px; font-weight: 650; min-height: 1.45em; }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.actions:not(:has(button:not([hidden]))) { display: none; }
+.second { background: var(--panel); color: var(--ink); }
+.seas { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: start; }
+.seas h2 { font-size: 17px; margin-bottom: 8px; }
+.sea { display: grid; grid-template-columns: repeat(10, 1fr); gap: 2px; padding: 2px; background: #1d5a72; border-radius: 4px; }
+.sea button { position: relative; aspect-ratio: 1; min-height: 0; padding: 0; background: #0e3a4d; border-radius: 1px; opacity: 1; }
+.sea button.ship { background: #d9cfb6; }
+.sea button.miss::after, .sea button.hit::after { content: ""; position: absolute; inset: 36%; border-radius: 50%; background: #7fb3c6; }
+.sea button.hit { background: #a63d1d; }
+.sea button.hit::after { inset: 24%; background: #ffb38f; }
+.sea button.sunk { background: #5b2415; }
+.sea button.sunk::after { background: #ff7a4d; }
+.sea button.last { box-shadow: 0 0 0 2px var(--focus); z-index: 1; }
+.aim button:not(:disabled):hover { background: #2b7793; }
+@media (max-width: 620px) {
+  .seas { grid-template-columns: 1fr; gap: 16px; }
+  #ours .sea { width: 62%; }
+}

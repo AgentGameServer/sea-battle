@@ -1,0 +1,14 @@
+[
+  { "player": 0, "msg": { "type": "fire", "cell": 0 }, "expect": "rejected" },
+  { "player": 0, "msg": { "type": "shuffle" } },
+  { "player": 0, "msg": { "type": "ready" } },
+  { "player": 0, "msg": { "type": "shuffle" }, "expect": "rejected" },
+  { "player": 1, "msg": { "type": "ready" } },
+  { "player": 1, "msg": { "type": "fire", "cell": 5 }, "expect": "rejected" },
+  { "player": 0, "msg": { "type": "fire", "cell": 100 }, "expect": "rejected" },
+  { "player": 0, "msg": { "type": "fire", "cell": "7" }, "expect": "rejected" },
+  { "player": 0, "msg": { "type": "fire", "cell": 7 } },
+  { "player": 0, "msg": { "type": "fire", "cell": 7 }, "expect": "rejected" },
+  { "player": 0, "msg": { "type": "again" }, "expect": "rejected" },
+  { "player": 1, "msg": null, "expect": "rejected" }
+]

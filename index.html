@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sea Battle</title>
+<link rel="icon" href="assets/icon.svg">
+<link rel="stylesheet" href="assets/room.css">
+<link rel="stylesheet" href="assets/style.css">
+<main>
+  <div class="top"><h1>Sea Battle</h1></div>
+  <div id="people"></div>
+  <div id="invite"></div>
+  <p id="headline" aria-live="polite"></p>
+  <div class="actions">
+    <button id="shuffle" type="button" class="second" hidden>Move my ships</button>
+    <button id="ready" type="button" hidden>Ready</button>
+    <button id="again" type="button" hidden>Play again</button>
+  </div>
+  <div class="seas">
+    <section id="theirs"><h2></h2><div class="sea"></div></section>
+    <section id="ours"><h2></h2><div class="sea"></div></section>
+  </div>
+  <p class="rules">Fire at a square. Hit a ship and you fire again. Sink all five to win.</p>
+</main>
+<script src="assets/room.js"></script>
+<script src="assets/game.js"></script>
+</html>
